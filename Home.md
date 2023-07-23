@@ -5,6 +5,13 @@ https://github.com/shemeshg/pass-simple-qt
 
 ## Screenshots
 
+![image](https://github.com/shemeshg/pass-simple-qt/assets/8200598/1a414f47-f90c-46bc-b7dd-9fd8307c9bc7)
+![image](https://github.com/shemeshg/pass-simple-qt/assets/8200598/3dac85b6-48d5-41c5-a426-66907284748b)
+![image](https://github.com/shemeshg/pass-simple-qt/assets/8200598/15697fe6-f136-4fbf-b61b-900de3aae837)
+![image](https://github.com/shemeshg/pass-simple-qt/assets/8200598/a77669c8-3f45-4da3-850f-172447e1dd02)
+
+## Old version screenshots
+
 ![Screen Shot 2023-02-04 at 3 10 37 PM](https://user-images.githubusercontent.com/8200598/216783680-96f5294c-c8d8-4a15-bcae-5aad8f36955d.png)
 ![Screen Shot 2023-02-04 at 3 10 49 PM](https://user-images.githubusercontent.com/8200598/216783682-3d2d3e0c-4363-4ef0-85b8-50d28a70006e.png)
 ![Screen Shot 2023-02-04 at 3 11 05 PM](https://user-images.githubusercontent.com/8200598/216783684-eb91659e-1e11-4fc2-afc7-7f69fafa8dbe.png)
